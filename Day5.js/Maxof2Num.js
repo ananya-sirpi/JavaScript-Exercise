@@ -1,0 +1,9 @@
+const findMax = function(a, b) {
+    if (a > b) {
+        console.log(a + " is greater");
+    } else {
+        console.log(b + " is greater");
+    }
+};
+
+findMax(10, 20);
